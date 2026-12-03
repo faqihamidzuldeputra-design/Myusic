@@ -1,0 +1,17 @@
+{
+  "name": "Musik — iOS 27 Spatial",
+  "short_name": "Musik",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06060b",
+  "theme_color": "#06060b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

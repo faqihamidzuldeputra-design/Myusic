@@ -1,0 +1,12 @@
+{
+  "appId": "com.musik.ios27",
+  "appName": "Musik",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#06060b"
+  }
+}

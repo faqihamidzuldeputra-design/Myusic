@@ -1,0 +1,18 @@
+{
+  "name": "musik-ios27-android",
+  "version": "1.0.0",
+  "description": "Apple Music x iOS 27 Spatial Music Player for Android",
+  "main": "www/index.html",
+  "scripts": {
+    "android:init": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
